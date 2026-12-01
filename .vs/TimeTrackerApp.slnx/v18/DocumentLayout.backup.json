@@ -1,0 +1,91 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\david\\OneDrive\\Desktop\\POO\\TimeTrackerApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8D66F3EE-1B87-4F70-820E-BD6826ADE2B6}|TimeTrackerApp\\TimeTrackerApp.csproj|c:\\users\\david\\onedrive\\desktop\\poo\\timetrackerapp\\timetrackerapp\\formprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D66F3EE-1B87-4F70-820E-BD6826ADE2B6}|TimeTrackerApp\\TimeTrackerApp.csproj|solutionrelative:timetrackerapp\\formprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D66F3EE-1B87-4F70-820E-BD6826ADE2B6}|TimeTrackerApp\\TimeTrackerApp.csproj|c:\\users\\david\\onedrive\\desktop\\poo\\timetrackerapp\\timetrackerapp\\formprincipal.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D66F3EE-1B87-4F70-820E-BD6826ADE2B6}|TimeTrackerApp\\TimeTrackerApp.csproj|solutionrelative:timetrackerapp\\formprincipal.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D66F3EE-1B87-4F70-820E-BD6826ADE2B6}|TimeTrackerApp\\TimeTrackerApp.csproj|c:\\users\\david\\onedrive\\desktop\\poo\\timetrackerapp\\timetrackerapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D66F3EE-1B87-4F70-820E-BD6826ADE2B6}|TimeTrackerApp\\TimeTrackerApp.csproj|solutionrelative:timetrackerapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D66F3EE-1B87-4F70-820E-BD6826ADE2B6}|TimeTrackerApp\\TimeTrackerApp.csproj|c:\\users\\david\\onedrive\\desktop\\poo\\timetrackerapp\\timetrackerapp\\formprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8D66F3EE-1B87-4F70-820E-BD6826ADE2B6}|TimeTrackerApp\\TimeTrackerApp.csproj|solutionrelative:timetrackerapp\\formprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\david\\OneDrive\\Desktop\\POO\\TimeTrackerApp\\TimeTrackerApp\\Program.cs",
+              "RelativeDocumentMoniker": "TimeTrackerApp\\Program.cs",
+              "ToolTip": "C:\\Users\\david\\OneDrive\\Desktop\\POO\\TimeTrackerApp\\TimeTrackerApp\\Program.cs",
+              "RelativeToolTip": "TimeTrackerApp\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T19:01:09.106Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormPrincipal.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\david\\OneDrive\\Desktop\\POO\\TimeTrackerApp\\TimeTrackerApp\\FormPrincipal.Designer.cs",
+              "RelativeDocumentMoniker": "TimeTrackerApp\\FormPrincipal.Designer.cs",
+              "ToolTip": "C:\\Users\\david\\OneDrive\\Desktop\\POO\\TimeTrackerApp\\TimeTrackerApp\\FormPrincipal.Designer.cs",
+              "RelativeToolTip": "TimeTrackerApp\\FormPrincipal.Designer.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAUwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T19:01:05.891Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FormPrincipal.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\david\\OneDrive\\Desktop\\POO\\TimeTrackerApp\\TimeTrackerApp\\FormPrincipal.cs",
+              "RelativeDocumentMoniker": "TimeTrackerApp\\FormPrincipal.cs",
+              "ToolTip": "C:\\Users\\david\\OneDrive\\Desktop\\POO\\TimeTrackerApp\\TimeTrackerApp\\FormPrincipal.cs [Design]",
+              "RelativeToolTip": "TimeTrackerApp\\FormPrincipal.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T19:01:00.928Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormPrincipal.cs",
+              "DocumentMoniker": "C:\\Users\\david\\OneDrive\\Desktop\\POO\\TimeTrackerApp\\TimeTrackerApp\\FormPrincipal.cs",
+              "RelativeDocumentMoniker": "TimeTrackerApp\\FormPrincipal.cs",
+              "ToolTip": "C:\\Users\\david\\OneDrive\\Desktop\\POO\\TimeTrackerApp\\TimeTrackerApp\\FormPrincipal.cs",
+              "RelativeToolTip": "TimeTrackerApp\\FormPrincipal.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAIAywBcAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T19:00:48.36Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

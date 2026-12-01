@@ -1,0 +1,14 @@
+﻿==========================================================
+      RELATÓRIO DE PRODUTIVIDADE - TIME TRACKER
+==========================================================
+Data/Hora do Relatório : 01/12/2026 16:04:07
+Usuário do Sistema     : david
+Máquina                : DAVID_GERALDI
+Tempo Total Monitorado : 00:01:09
+----------------------------------------------------------
+Aplicação              | Tempo      | Uso (%) | Última Janela
+----------------------------------------------------------
+chrome                 | 00:00:52   |   75,3% | (167) WhatsApp - Google Chrome
+TimeTrackerApp         | 00:00:16   |   23,2% | Time Tracker - Monitor de Atividades ...
+explorer               | 00:00:01   |    1,5% | (Sem título)
+==========================================================

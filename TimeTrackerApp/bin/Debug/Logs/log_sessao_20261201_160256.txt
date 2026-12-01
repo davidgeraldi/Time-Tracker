@@ -1,0 +1,24 @@
+﻿=== INÍCIO DO MONITORAMENTO: 01/12/2026 16:02:56 ===
+[16:02:57] Foco alterado -> Aplicação: TimeTrackerApp | Janela: Time Tracker - Monitor de Atividades para Produtividade
+[16:03:01] Foco alterado -> Aplicação: chrome | Janela: Time Tracker C# - Google Gemini - Google Chrome
+[16:03:04] Foco alterado -> Aplicação: TimeTrackerApp | Janela: Time Tracker - Monitor de Atividades para Produtividade
+[16:03:05] Foco alterado -> Aplicação: explorer | Janela: (Sem título)
+[16:03:06] Foco alterado -> Aplicação: chrome | Janela: Atividade de keylogger em C# - Claude - Google Chrome
+[16:03:34] Foco alterado -> Aplicação: TimeTrackerApp | Janela: Time Tracker - Monitor de Atividades para Produtividade
+[16:03:45] Foco alterado -> Aplicação: chrome | Janela: (167) WhatsApp - Google Chrome
+
+==========================================================
+      RELATÓRIO DE PRODUTIVIDADE - TIME TRACKER
+==========================================================
+Data/Hora do Relatório : 01/12/2026 16:04:07
+Usuário do Sistema     : david
+Máquina                : DAVID_GERALDI
+Tempo Total Monitorado : 00:01:09
+----------------------------------------------------------
+Aplicação              | Tempo      | Uso (%) | Última Janela
+----------------------------------------------------------
+chrome                 | 00:00:52   |   75,3% | (167) WhatsApp - Google Chrome
+TimeTrackerApp         | 00:00:16   |   23,2% | Time Tracker - Monitor de Atividades ...
+explorer               | 00:00:01   |    1,5% | (Sem título)
+==========================================================
+

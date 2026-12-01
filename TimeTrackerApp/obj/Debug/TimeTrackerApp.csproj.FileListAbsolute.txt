@@ -1,0 +1,9 @@
+C:\Users\david\OneDrive\Desktop\POO\TimeTrackerApp\TimeTrackerApp\obj\Debug\TimeTrackerApp.csproj.AssemblyReference.cache
+C:\Users\david\OneDrive\Desktop\POO\TimeTrackerApp\TimeTrackerApp\obj\Debug\TimeTrackerApp.Properties.Resources.resources
+C:\Users\david\OneDrive\Desktop\POO\TimeTrackerApp\TimeTrackerApp\obj\Debug\TimeTrackerApp.csproj.GenerateResource.cache
+C:\Users\david\OneDrive\Desktop\POO\TimeTrackerApp\TimeTrackerApp\obj\Debug\TimeTrackerApp.csproj.CoreCompileInputs.cache
+C:\Users\david\OneDrive\Desktop\POO\TimeTrackerApp\TimeTrackerApp\bin\Debug\TimeTrackerApp.exe.config
+C:\Users\david\OneDrive\Desktop\POO\TimeTrackerApp\TimeTrackerApp\bin\Debug\TimeTrackerApp.exe
+C:\Users\david\OneDrive\Desktop\POO\TimeTrackerApp\TimeTrackerApp\bin\Debug\TimeTrackerApp.pdb
+C:\Users\david\OneDrive\Desktop\POO\TimeTrackerApp\TimeTrackerApp\obj\Debug\TimeTrackerApp.exe
+C:\Users\david\OneDrive\Desktop\POO\TimeTrackerApp\TimeTrackerApp\obj\Debug\TimeTrackerApp.pdb
